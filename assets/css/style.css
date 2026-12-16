@@ -719,3 +719,24 @@ input,textarea,select{font-family:inherit;font-size:15px}
 .foot-contact .btn{width:100%;text-align:center}
 @media (max-width:1024px){.foot-top{grid-template-columns:repeat(3,1fr)}.cert-in{flex-direction:column;align-items:stretch}.cert-txt{max-width:none}}
 @media (max-width:760px){.foot-top{grid-template-columns:1fr 1fr}.cert-list{grid-template-columns:repeat(2,1fr)}}
+
+
+/* ---------- QA 修正 2：H1/表格/移动端横向溢出 ---------- */
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.cols-form{grid-template-columns:1.5fr 1fr;margin-top:26px}
+@media (max-width:1024px){.cols-form{grid-template-columns:1fr}}
+@media (max-width:760px){
+  .cols[style]{grid-template-columns:1fr !important}
+  .stats[style]{grid-template-columns:repeat(2,1fr) !important}
+  .facts-grid[style]{grid-template-columns:1fr !important}
+  .gallery[style],.photo-wall[style]{grid-template-columns:repeat(2,1fr) !important}
+  .p-grid[style],.cat-grid[style]{grid-template-columns:repeat(2,1fr) !important}
+  .case-grid[style]{grid-template-columns:1fr !important}
+  .sol-cards[style]{grid-template-columns:1fr !important}
+  .step-grid[style],.svc-grid[style],.contact-grid[style]{grid-template-columns:repeat(2,1fr) !important}
+  .sol-card[style*="150px"]{grid-template-columns:1fr !important}
+  .sol-card[style*="150px"]>img{width:100% !important;height:150px !important}
+  .article[style]{max-width:100% !important}
+  .page-banner h1{font-size:26px;line-height:1.32}
+  img{max-width:100%}
+}

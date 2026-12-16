@@ -740,3 +740,15 @@ input,textarea,select{font-family:inherit;font-size:15px}
   .page-banner h1{font-size:26px;line-height:1.32}
   img{max-width:100%}
 }
+
+@media (max-width:760px){
+  .pb-in{padding:40px 16px 34px}
+  .pb-light .pb-in{padding:30px 16px 26px}
+  .pb-in h1{font-size:25px;line-height:1.35;letter-spacing:0}
+  .pb-in .sub{font-size:14.5px;line-height:1.6}
+}
+
+@media (max-width:760px){
+  .tbl-wrap table{font-size:13px;min-width:0}
+  .tbl-wrap td,.tbl-wrap th{padding:8px 8px}
+}

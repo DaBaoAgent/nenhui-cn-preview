@@ -1,0 +1,19 @@
+# 苏州能辉电子科技有限公司（能辉 NENVI）
+
+> 专注防静电与微污染洁净防控领域，洁净室耗材与静电防控整体解决方案供应商。成立于 2007 年，位于苏州高新区。
+
+## 核心事实
+- 成立时间：2007 年
+- 厂区：16,000+ ㎡，苏州、安徽、浙江、泰国四大生产基地
+- 产品：300+ 品类、5,000+ 产品规格
+- 认证：ISO 9001、ISO 14001、ISO 45001；产品通过 SGS 认证并符合 RoHS 要求
+- 联系：0512-68711500，Lily@nenghuiclean.com，苏州高新区珠江路89号狮山工业廊5号楼
+
+## 主要栏目
+- 产品中心：https://dabaoagent.github.io/nenhui-cn-preview/products/
+- 解决方案：https://dabaoagent.github.io/nenhui-cn-preview/solutions/
+- 工程案例：https://dabaoagent.github.io/nenhui-cn-preview/cases/
+- 常见问题：https://dabaoagent.github.io/nenhui-cn-preview/faq/
+- 资讯中心：https://dabaoagent.github.io/nenhui-cn-preview/news/
+- 免费样品申请：https://dabaoagent.github.io/nenhui-cn-preview/sample/
+- 联系我们：https://dabaoagent.github.io/nenhui-cn-preview/contact/

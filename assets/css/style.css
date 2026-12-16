@@ -752,3 +752,22 @@ input,textarea,select{font-family:inherit;font-size:15px}
   .tbl-wrap table{font-size:13px;min-width:0}
   .tbl-wrap td,.tbl-wrap th{padding:8px 8px}
 }
+
+
+/* ---------- QA 修正 3：手机端资料下载卡与联系卡 ---------- */
+.dl-item>span{flex:1 1 auto;min-width:0}
+.dl-item b{display:inline!important;margin:0!important;white-space:nowrap}
+@media (max-width:760px){
+  .contact-grid,.contact-grid[style]{grid-template-columns:1fr !important}
+  .ct-card{padding:20px}
+  .ct-card b{word-break:normal;overflow-wrap:anywhere;font-size:19px}
+  .ct-card b.big{font-size:22px}
+  .dl-item{gap:10px}
+  .dl-item b{font-size:15px}
+  .dl-item .btn-sm{padding:8px 14px;font-size:13px;line-height:1;flex:0 0 auto;white-space:nowrap}
+}
+
+.dl-item svg{width:24px;height:24px;flex:0 0 24px;color:var(--green)}
+.dl-item>span{align-items:center;gap:10px}
+.dl-item b{white-space:normal!important;line-height:1.45}
+.dl-item .btn{flex:0 0 auto;white-space:nowrap}

@@ -49,6 +49,7 @@
       idx = (i + n) % n;
       track.style.transform = 'translateX(' + (-idx * 100) + '%)';
       dots.forEach(function (d, k) { d.classList.toggle('on', k === idx); });
+      slides.forEach(function (sl, k) { sl.classList.toggle('on', k === idx); });
     };
     var play = function () { stop(); timer = setInterval(function () { go(idx + 1); }, 6000); };
     var stop = function () { if (timer) clearInterval(timer); };
@@ -63,7 +64,7 @@
       if (sx === null) return; var dx = e.changedTouches[0].clientX - sx;
       if (Math.abs(dx) > 40) { go(idx + (dx < 0 ? 1 : -1)); play(); } sx = null;
     }, { passive: true });
-    play();
+    go(0); play();
   }
 
   /* ---------- carousels (scroll-snap tracks) ---------- */
@@ -77,12 +78,17 @@
     var bar = $('.car-bar i', box), cnt = $('.car-count', box);
     var upd = function () {
       var max = tr.scrollWidth - tr.clientWidth;
-      var r = max > 0 ? tr.scrollLeft / max : 1;
+      var r = max > 0 ? tr.scrollLeft / max : 0;
       var total = tr.children.length;
-      if (bar) bar.style.width = Math.max(22, Math.round((tr.clientWidth / tr.scrollWidth) * 100)) + '%', bar.style.left = (r * (100 - Math.max(22, Math.round((tr.clientWidth / tr.scrollWidth) * 100)))) + '%';
+      var card = tr.querySelector('.series-card,.case-card');
+      var gap = parseFloat(getComputedStyle(tr).columnGap || getComputedStyle(tr).gap || '22') || 22;
+      var cw = card ? card.offsetWidth + gap : tr.clientWidth;
+      var per = Math.max(1, Math.round(tr.clientWidth / cw));
+      var w = Math.max(22, Math.round((tr.clientWidth / Math.max(1, tr.scrollWidth)) * 100));
+      if (bar) { bar.style.width = w + '%'; bar.style.left = (r * (100 - w)) + '%'; }
       if (cnt) {
-        var per = 4, cur = Math.min(total, Math.round(tr.scrollLeft / (tr.querySelector('.series-card,.case-card').offsetWidth + 22)) + per);
-        cnt.textContent = ('0' + Math.min(total, per)).slice(-2) + ' / ' + ('0' + total).slice(-2);
+        var end = Math.min(total, Math.max(per, Math.round(tr.scrollLeft / cw) + per));
+        cnt.textContent = ('0' + end).slice(-2) + ' / ' + ('0' + total).slice(-2);
       }
     };
     tr.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd); upd();
@@ -147,15 +153,31 @@
         var lab = el.getAttribute('data-label') || el.name;
         lines.push(lab + '：' + v);
       });
-      // 简单校验必填
-      var bad = null;
+      // 必填 + 邮箱/电话格式校验
+      var bad = null, badmsg = '';
       $$('[required]', f).forEach(function (el) { if (!bad && !(el.value || '').trim()) bad = el; });
       if (bad) { bad.focus(); window.nvToast('请填写必填项：' + (bad.getAttribute('data-label') || bad.name)); return; }
+      $$('[name]', f).forEach(function (el) {
+        if (bad) return;
+        var v = (el.value || '').trim(); if (!v) return;
+        var nm = (el.name || '').toLowerCase(), tp = (el.type || '').toLowerCase();
+        if (tp === 'email' || nm.indexOf('email') > -1) { if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { bad = el; badmsg = '请填写正确的邮箱地址'; } }
+        else if (nm.indexOf('tel') > -1 || nm.indexOf('phone') > -1 || nm.indexOf('mobile') > -1 || nm.indexOf('电话') > -1 || nm.indexOf('手机') > -1) { if (!/^[0-9+\-\s()]{7,20}$/.test(v)) { bad = el; badmsg = '请填写正确的电话号码'; } }
+      });
+      if (bad) { bad.focus(); window.nvToast(badmsg || '请检查填写内容'); return; }
       var body = '通过能辉官网提交：\n\n' + lines.join('\n') + '\n\n（提交页面：' + location.href + '）';
       var href = 'mailto:' + to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(body).catch(function () {}); } catch (e) {}
       window.location.href = href;
-      var ok = $('.form-ok', f); if (ok) ok.classList.add('show');
-      window.nvToast('已为您打开邮件客户端，点击发送即可；如未弹出，请直接致电 0512-68711500');
+      var ok = $('.form-ok', f);
+      if (ok) {
+        ok.classList.add('show');
+        if (!ok.getAttribute('data-copy-tip')) {
+          ok.setAttribute('data-copy-tip', '1');
+          ok.insertAdjacentHTML('beforeend', '<span class="form-copy-tip">留言内容已自动复制；如邮件客户端未弹出，可直接粘贴到邮件或微信发送，或致电 0512-68711500。</span>');
+        }
+      }
+      window.nvToast('已复制留言内容并打开邮件客户端，点击发送即可；如未弹出请直接粘贴发送');
     });
   });
 
@@ -210,4 +232,102 @@
 
   /* ---------- footer year ---------- */
   $$('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
+  /* ---------- v3: 阅读进度 / 悬浮咨询栏 / 数字滚动 / 滚动显现 ---------- */
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var prog = document.createElement('div'); prog.className = 'scroll-progress'; document.body.appendChild(prog);
+  var dockEl = $('#floatDock');
+  var v3OnScroll = function () {
+    var de = document.documentElement;
+    var max = de.scrollHeight - window.innerHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+    prog.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+    if (dockEl) dockEl.classList.toggle('show', window.scrollY > 300);
+  };
+  window.addEventListener('scroll', v3OnScroll, { passive: true });
+  window.addEventListener('resize', v3OnScroll);
+  v3OnScroll();
+
+  var wcWrap = $('.dock-wechat');
+  if (wcWrap) {
+    var wcBtn = $('.dock-btn', wcWrap);
+    if (wcBtn) wcBtn.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); wcWrap.classList.toggle('open'); });
+    document.addEventListener('click', function (e) { if (!wcWrap.contains(e.target)) wcWrap.classList.remove('open'); });
+  }
+
+  if (!reduceMotion && 'IntersectionObserver' in window) {
+    /* 数字滚动 */
+    $$('.stat b').forEach(function (b) {
+      var tn = null;
+      for (var k = 0; k < b.childNodes.length; k++) { if (b.childNodes[k].nodeType === 3 && /\d/.test(b.childNodes[k].textContent)) { tn = b.childNodes[k]; break; } }
+      if (!tn) return;
+      var orig = tn.textContent, mm = orig.match(/(\D*)([\d,]+)(.*)/);
+      if (!mm) return;
+      var pre = mm[1], numTxt = mm[2], suf = mm[3], target = parseInt(numTxt.replace(/,/g, ''), 10);
+      if (!isFinite(target) || target < 2) return;
+      var hasComma = numTxt.indexOf(',') > -1;
+      var fmt = function (v) { var s = String(v); if (hasComma) s = s.replace(/\B(?=(\d{3})+(?!\d))/g, ','); return pre + s + suf; };
+      var started = false;
+      var runCount = function () {
+        if (started) return; started = true;
+        var t0 = null, dur = 1300;
+        var step = function (ts) {
+          if (!t0) t0 = ts;
+          var pp = Math.min(1, (ts - t0) / dur), ee = 1 - Math.pow(1 - pp, 3);
+          tn.textContent = pp < 1 ? fmt(Math.round(target * ee)) : orig;
+          if (pp < 1) requestAnimationFrame(step);
+        };
+        tn.textContent = fmt(0);
+        requestAnimationFrame(step);
+      };
+      var ioN = new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) { ioN.disconnect(); runCount(); } }); }, { threshold: 0.35 });
+      ioN.observe(b);
+    });
+
+    /* 滚动显现 */
+    var rvSels = [
+      '.sec-head', '.about-home .eyebrow', '.about-home h2', '.about-home h3', '.about-home .lead', '.about-home .more', '.about-home .stats', '.about-home .about-imgs',
+      '.series-wrap', '.ind-grid', '.ind-more', '.svc-wheel', '.svc-hint', '.case-row', '.cert-in', '.inq-band', '.news-tabs', '.news-home', '.home-extra',
+      '.partners-home .logo-marquee',
+      '.page-wrap .article > *:not(.gallery):not(.photo-wall):not(.step-grid):not(.sol-cards):not(.partner-wall)',
+      '.page-wrap .side > *',
+      '.gallery > figure', '.photo-wall > figure', '.step-grid > *', '.sol-cards > *', '.cat-grid > *', '.p-grid > *', '.case-grid > *', '.news-list-page > *',
+      '.dl-list > .dl-item', '.contact-grid > .ct-card', '.svc-grid > .svc-card', '.hl-grid > .hl', '.faq-list > details', '.tag-cloud > *', '.search-item'
+    ];
+    var rvEls = [];
+    rvSels.forEach(function (sel) {
+      try {
+        $$(sel).forEach(function (el) { if (rvEls.indexOf(el) < 0 && el.offsetParent !== null) rvEls.push(el); });
+      } catch (e) {}
+    });
+    rvEls.forEach(function (el) {
+      var sibs = el.parentNode ? el.parentNode.children : null;
+      var i = sibs ? Array.prototype.indexOf.call(sibs, el) : 0;
+      el.style.setProperty('--rv-delay', Math.min(Math.max(i, 0), 5) * 65 + 'ms');
+      el.classList.add('reveal');
+    });
+    var showEl = function (el) {
+      if (!el.classList.contains('reveal') || el.classList.contains('in')) return;
+      el.classList.add('in');
+      var clean = function () {
+        if (el._rvClean) return; el._rvClean = true;
+        el.removeEventListener('animationend', clean);
+        el.classList.remove('reveal', 'in');
+        el.style.removeProperty('--rv-delay');
+      };
+      el.addEventListener('animationend', clean);
+      setTimeout(clean, 1500);
+    };
+    var ioR = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting) { showEl(en.target); ioR.unobserve(en.target); } });
+    }, { threshold: 0.06, rootMargin: '0px 0px -5% 0px' });
+    rvEls.forEach(function (el) { ioR.observe(el); });
+    setTimeout(function () {
+      rvEls.forEach(function (el) {
+        if (el.classList.contains('reveal') && !el.classList.contains('in')) {
+          el.classList.add('in');
+          setTimeout(function () { el.classList.remove('reveal', 'in'); el.style.removeProperty('--rv-delay'); }, 900);
+        }
+      });
+    }, 2600);
+  }
 })();

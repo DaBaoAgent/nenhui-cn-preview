@@ -7,6 +7,7 @@
 - 质量与环境体系：ISO 9001（证书编号 11326Q00362R0371，有效期至 2029-10-26）、ISO 14001（证书编号 11326E00253R0371，有效期至 2029-10-26）；可提供 ISO 45001、SGS、RoHS 等符合性资料（具体范围以证书/报告为准）
 - 联系人：郁君君（商务部总监）；电话：0512-68711500；手机：13092619861；邮箱：Lily@nenghuiclean.com
 - 地址：苏州高新区珠江路855号狮山工业廊5号厂房；工作时间：周一至周六 8:30–17:30
+- 品牌说明：能辉 NENVI 为主品牌；恩莱诗 ENLES 为能辉关联品牌，本网站涉及恩莱诗的内容均按关联品牌口径标注。
 ## 产品线
 - [人体防护类](https://dabaoagent.github.io/nenhui-cn-preview/products/personal-protection/)：无尘服、防静电服、防静电鞋、手套、口罩与一次性防护用品，覆盖从更衣室到产线的全身防护。
 - [除尘清洁类](https://dabaoagent.github.io/nenhui-cn-preview/products/cleaning-wiping/)：无尘布、无尘纸、工业擦拭纸、锂电池专用无纺布、无尘打印纸与净化棉签，覆盖洁净擦拭全场景。
@@ -126,18 +127,18 @@
 - [一次性手套“无粉”重要吗？](https://dabaoagent.github.io/nenhui-cn-preview/faq/glove-powder/)：重要。有粉手套可能带来颗粒污染，洁净室通常要求无粉或低粉尘产品；同时还要关注低硫、低氯等指标，尤其是对离子敏感的工位。补充说明：鞋类要与导电地面、防静电袜或脚环配套形成泄放通道，手套要按工位对透气、贴合、耐溶剂与离子水平的要求取舍；一次性与可重复使用款应结合单班更换次数核算。
 - [防静电无尘手套和劳保手套怎么区分使用？](https://dabaoagent.github.io/nenhui-cn-preview/faq/gloves-vs-labour/)：防静电无尘手套用于洁净车间内对静电与发尘有要求的工位；劳保手套（尼龙、PU、丁腈涂掌、防切割等）主要用于机加工、仓储、搬运等一般作业防护，不作为洁净室内的洁净防护使用。补充说明：鞋类要与导电地面、防静电袜或脚环配套形成泄放通道，手套要按工位对透气、贴合、耐溶剂与离子水平的要求取舍。
 ## 资讯文章（26 篇，节选）
-- [能辉中文站即将全新上线：参照顾地版式，重新梳理选型与服务体系](https://dabaoagent.github.io/nenhui-cn-preview/news/neng-hui-website-new-launch/)：新中文站参考顾地官网的版式与栏目结构，围绕产品、解决方案、服务中心、工程案例与资讯中心重构，让客户找产品、看案例、申请样品更直接。（2026-12-15）
-- [能辉围绕七条产品线推出“无尘室运维”与“降本增效”两项服务方案](https://dabaoagent.github.io/nenhui-cn-preview/news/neng-hui-wu-chen-shi-yun-wei-fang-an-sheng-ji/)：在人体防护、除尘清洁、静电控制、无尘室环境管控四大产品线之外，能辉进一步梳理回收清洗、无尘室运维与降本增效三项服务，形成“产品 + 服务”的一站式供应。（2026-12-08）
-- [无尘布怎么选：材质、织法、克重与洁净等级一次讲清](https://dabaoagent.github.io/nenhui-cn-preview/news/how-to-choose-cleanroom-wipes/)：面对超细、亚超细、聚酯、防静电、卷轴等多种无尘布，按洁净等级、被擦拭表面与工艺要求三步选型更稳妥。（2026-12-05）
-- [苏州能辉电子亮相CIBF2026，锂电池专用无纺布完成现场对接与样品验证](https://dabaoagent.github.io/nenhui-cn-preview/news/neng-hui-liang-xiang-xin-neng-yuan-zhan-li-dian-chi-wu-fang-bu-dui-jie/)：第十八届深圳国际电池技术交流会 / 展览会 2026 年 5 月 13—15 日 深圳国际会展中心（宝安）（2026-11-20）
-- [从苏州到越南：一次上门交付，把锂电池卷轴无纺布清洁方案落到工位](https://dabaoagent.github.io/nenhui-cn-preview/news/n-cong-su-zhou-dao-yue-nan-yi-ci-shang-men-jiao-fu-ba-li-dian-chi-juan-zhou-wu-fang-bu-qing-jie-fang-an-luo-dao-gong-wei/)：东南亚新能源电池制造集群近年来持续扩建，越南等地的整车与电池工厂对洁净车间耗材、静电防护与本地化交付提出了更高要求。本案例仅从工艺现场与耗材配套角度总结经验，不涉及客户名称、产能数据与第三方商业信息的披露。（2026-11-20）
-- [半导体洁净室耗材：国产化替代与精细化选型正在发生](https://dabaoagent.github.io/nenhui-cn-preview/news/ban-dao-ti-jie-jing-shi-hao-cai-qu-shi/)：随着国内晶圆制造与封测产能持续扩张，洁净室耗材的国产化替代和按工位精细化选型成为采购与工程团队关注的两条主线。（2026-11-18）
-- [无尘布和无尘纸有什么区别？适用场景一次看懂](https://dabaoagent.github.io/nenhui-cn-preview/news/cleanroom-wipes-vs-paper/)：无尘布可干湿两用、耐擦拭；无尘纸质软、吸液快、成本低。两者不是替代关系，而是按工位各司其职。（2026-11-05）
-- [从洁净盲区到全链管控：能辉 NENVI打造高端精密制造微污染防控新范式](https://dabaoagent.github.io/nenhui-cn-preview/news/n-cong-jie-jing-mang-qu-dao-quan-lian-guan-kong-en-lai-shi-da-zao-gao-duan-jing-mi-zhi-zao-wei-wu-ran-fang-kong-xin-fan-shi/)：作为源自苏州精密制造洁净室一线实战的耗材品牌，能辉 NENVI（苏州能辉电子科技有限公司）沉淀多年洁净擦拭与静电防护实战经验，对外输出“全品类覆盖、场景适配、定制响应”的配套能力，服务电子制造、半导体光学、新能源锂电池、太阳能光伏、航空航天。（2026-11-02）
-- [半导体百级洁净车间，无尘布怎么选？](https://dabaoagent.github.io/nenhui-cn-preview/news/n-ban-dao-ti-bai-ji-jie-jing-che-jian-wu-chen-bu-zen-me-xuan/)：适用范围：本文适用于半导体百级洁净车间擦拭耗材的选型与来料检验，聚焦聚酯无尘布与木浆无尘布的对比选择，供工艺、品质、采购人员参考。（2026-11-02）
-- [能辉 NENVI在洁净室耗材行业的定位解析](https://dabaoagent.github.io/nenhui-cn-preview/news/n-en-lai-shi-zai-jie-jing-shi-hao-cai-xing-ye-de-ding-wei-jie-xi/)：在高端精密制造日益追求极致良率与产品可靠性的今天，生产环境中微米级的尘埃颗粒、难以察觉的静电放电，都可能成为影响最终品质的关键变量。洁净室耗材，作为构成受控环境的基础要素，已从幕后走向台前，成为决定制程精度的核心环节之一。在这一专业化程度极。（2026-11-02）
-- [锂电池专用无纺布评测：无尘布工业擦拭静电防护](https://dabaoagent.github.io/nenhui-cn-preview/news/n-li-dian-chi-zhuan-yong-wu-fang-bu-ping-ce-wu-chen-bu-gong-ye-ca-shi-jing-dian-fang-hu/)：适用范围：本文适用于锂电池前段（搅拌、涂布、辊压分切）、中段（卷绕、注液、封装）、后段（化成、分容）及PACK模组装配全工序的无纺布、无尘纸、无尘布选型与评测，面向锂电工艺、品质、采购人员。（2026-11-02）
-- [无尘纸选购指南：锂电、半导体洁净车间怎么选不踩坑](https://dabaoagent.github.io/nenhui-cn-preview/news/n-wu-chen-zhi-xuan-gou-zhi-nan-li-dian-ban-dao-ti-jie-jing-che-jian-zen-me-xuan-bu-cai-keng/)：适用范围：本文适用于锂电电芯制造、半导体封装、 SMT 、光学模组、精密零部件洁净工位，用于擦拭油污、电解液、 IPA 溶剂、台面工装、治具的一次性无尘纸选型、试样、验收与采购参考；不适合百级及以上超高洁净核心晶圆光刻工作面擦拭。（2026-10-26）
+- [能辉中文站即将全新上线：参照顾地版式，重新梳理选型与服务体系](https://dabaoagent.github.io/nenhui-cn-preview/news/neng-hui-website-new-launch/)（2026-12-15）：新中文站参考顾地官网的版式与栏目结构，围绕产品、解决方案、服务中心、工程案例与资讯中心重构，让客户找产品、看案例、申请样品更直接。
+- [能辉围绕七条产品线推出“无尘室运维”与“降本增效”两项服务方案](https://dabaoagent.github.io/nenhui-cn-preview/news/neng-hui-wu-chen-shi-yun-wei-fang-an-sheng-ji/)（2026-12-08）：在人体防护、除尘清洁、静电控制、无尘室环境管控四大产品线之外，能辉进一步梳理回收清洗、无尘室运维与降本增效三项服务，形成“产品 + 服务”的一站式供应。
+- [无尘布怎么选：材质、织法、克重与洁净等级一次讲清](https://dabaoagent.github.io/nenhui-cn-preview/news/how-to-choose-cleanroom-wipes/)（2026-12-05）：面对超细、亚超细、聚酯、防静电、卷轴等多种无尘布，按洁净等级、被擦拭表面与工艺要求三步选型更稳妥。
+- [苏州能辉电子亮相CIBF2026，锂电池专用无纺布完成现场对接与样品验证](https://dabaoagent.github.io/nenhui-cn-preview/news/neng-hui-liang-xiang-xin-neng-yuan-zhan-li-dian-chi-wu-fang-bu-dui-jie/)（2026-11-20）：第十八届深圳国际电池技术交流会 / 展览会 2026 年 5 月 13—15 日 深圳国际会展中心（宝安）。
+- [从苏州到越南：一次上门交付，把锂电池卷轴无纺布清洁方案落到工位](https://dabaoagent.github.io/nenhui-cn-preview/news/n-cong-su-zhou-dao-yue-nan-yi-ci-shang-men-jiao-fu-ba-li-dian-chi-juan-zhou-wu-fang-bu-qing-jie-fang-an-luo-dao-gong-wei/)（2026-11-20）：东南亚新能源电池制造集群近年来持续扩建，越南等地的整车与电池工厂对洁净车间耗材、静电防护与本地化交付提出了更高要求。本案例仅从工艺现场与耗材配套角度总结经验，不涉及客户名称、产能数据与第三方商业信息的披露。
+- [半导体洁净室耗材：国产化替代与精细化选型正在发生](https://dabaoagent.github.io/nenhui-cn-preview/news/ban-dao-ti-jie-jing-shi-hao-cai-qu-shi/)（2026-11-18）：随着国内晶圆制造与封测产能持续扩张，洁净室耗材的国产化替代和按工位精细化选型成为采购与工程团队关注的两条主线。
+- [无尘布和无尘纸有什么区别？适用场景一次看懂](https://dabaoagent.github.io/nenhui-cn-preview/news/cleanroom-wipes-vs-paper/)（2026-11-05）：无尘布可干湿两用、耐擦拭；无尘纸质软、吸液快、成本低。两者不是替代关系，而是按工位各司其职。
+- [从洁净盲区到全链管控：能辉 NENVI打造高端精密制造微污染防控新范式](https://dabaoagent.github.io/nenhui-cn-preview/news/n-cong-jie-jing-mang-qu-dao-quan-lian-guan-kong-en-lai-shi-da-zao-gao-duan-jing-mi-zhi-zao-wei-wu-ran-fang-kong-xin-fan-shi/)（2026-11-02）：作为源自苏州精密制造洁净室一线实战的耗材品牌，能辉 NENVI（苏州能辉电子科技有限公司）沉淀多年洁净擦拭与静电防护实战经验，对外输出“全品类覆盖、场景适配、定制响应”的配套能力，服务电子制造、半导体光学、新能源锂电池、太阳能光伏。
+- [半导体百级洁净车间，无尘布怎么选？](https://dabaoagent.github.io/nenhui-cn-preview/news/n-ban-dao-ti-bai-ji-jie-jing-che-jian-wu-chen-bu-zen-me-xuan/)（2026-11-02）：适用范围：本文适用于半导体百级洁净车间擦拭耗材的选型与来料检验，聚焦聚酯无尘布与木浆无尘布的对比选择，供工艺、品质、采购人员参考。
+- [能辉 NENVI在洁净室耗材行业的定位解析](https://dabaoagent.github.io/nenhui-cn-preview/news/n-en-lai-shi-zai-jie-jing-shi-hao-cai-xing-ye-de-ding-wei-jie-xi/)（2026-11-02）：在高端精密制造日益追求极致良率与产品可靠性的今天，生产环境中微米级的尘埃颗粒、难以察觉的静电放电，都可能成为影响最终品质的关键变量。洁净室耗材，作为构成受控环境的基础要素，已从幕后走向台前，成为决定制程精度的核心环节之一。
+- [锂电池专用无纺布评测：无尘布工业擦拭静电防护](https://dabaoagent.github.io/nenhui-cn-preview/news/n-li-dian-chi-zhuan-yong-wu-fang-bu-ping-ce-wu-chen-bu-gong-ye-ca-shi-jing-dian-fang-hu/)（2026-11-02）：适用范围：本文适用于锂电池前段（搅拌、涂布、辊压分切）、中段（卷绕、注液、封装）、后段（化成、分容）及PACK模组装配全工序的无纺布、无尘纸、无尘布选型与评测，面向锂电工艺、品质、采购人员。
+- [无尘纸选购指南：锂电、半导体洁净车间怎么选不踩坑](https://dabaoagent.github.io/nenhui-cn-preview/news/n-wu-chen-zhi-xuan-gou-zhi-nan-li-dian-ban-dao-ti-jie-jing-che-jian-zen-me-xuan-bu-cai-keng/)（2026-10-26）：适用范围：本文适用于锂电电芯制造、半导体封装、 SMT 、光学模组、精密零部件洁净工位，用于擦拭油污、电解液、 IPA 溶剂、台面工装、治具的一次性无尘纸选型、试样、验收与采购参考；不适合百级及以上超高洁净核心晶圆光刻工作面擦拭。
 ## 政策与导航
 - [隐私政策](https://dabaoagent.github.io/nenhui-cn-preview/privacy/)
 - [服务条款](https://dabaoagent.github.io/nenhui-cn-preview/terms/)

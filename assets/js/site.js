@@ -36,7 +36,9 @@
       e.preventDefault();
       var sub = a.nextElementSibling; if (!sub) return;
       sub.classList.toggle('open');
-      var s = a.querySelector('span'); if (s) s.textContent = sub.classList.contains('open') ? '−' : '+';
+      var openNow = sub.classList.contains('open');
+      a.setAttribute('aria-expanded', openNow ? 'true' : 'false');
+      var s = a.querySelector('span'); if (s) s.textContent = openNow ? '−' : '+';
     });
   });
 

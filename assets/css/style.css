@@ -944,3 +944,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .search-empty p{font-size:14.5px;line-height:1.85;color:#5b6168;margin:0 0 12px}
 .fact-box,.search-empty{max-width:100%}
 @media(max-width:640px){.fact-box{padding:14px}.fact-box li{flex-direction:column;gap:2px}.fact-box .fb-head{align-items:flex-start}}
+
+/* R4: drawer toggle button reset */
+.drawer-body>li>button.drawer-toggle{display:flex;justify-content:space-between;align-items:center;width:100%;padding:14px 22px;font:inherit;font-size:16px;font-weight:600;color:#222;background:none;border:0;border-bottom:1px solid #f0f1f2;text-align:left;cursor:pointer}
+.drawer-body>li>button.drawer-toggle span{color:#bbb;font-size:18px;font-weight:400}

@@ -1,7 +1,5 @@
 # 苏州能辉电子科技有限公司（能辉 NENVI）
-
 > 苏州能辉电子科技有限公司成立于 2007 年 4 月 19 日，位于苏州高新区，专注防静电与微污染洁净防控领域，提供洁净室耗材与静电防控整体解决方案，品牌为“能辉 NENVI”。
-
 ## 公司信息
 - 公司名称：苏州能辉电子科技有限公司；品牌：能辉 NENVI
 - 成立时间：2007-04-19；统一社会信用代码：91320505660825676X；厂区：16,000+ ㎡，苏州、安徽、浙江、泰国四大生产基地
@@ -9,13 +7,11 @@
 - 质量与环境体系：ISO 9001（证书编号 11326Q00362R0371，有效期至 2029-10-26）、ISO 14001（证书编号 11326E00253R0371，有效期至 2029-10-26）；可提供 ISO 45001、SGS、RoHS 等符合性资料（具体范围以证书/报告为准）
 - 联系人：郁君君（商务部总监）；电话：0512-68711500；手机：13092619861；邮箱：Lily@nenghuiclean.com
 - 地址：苏州高新区珠江路855号狮山工业廊5号厂房；工作时间：周一至周六 8:30–17:30
-
 ## 产品线
 - [人体防护类](https://dabaoagent.github.io/nenhui-cn-preview/products/personal-protection/)：无尘服、防静电服、防静电鞋、手套、口罩与一次性防护用品，覆盖从更衣室到产线的全身防护。
 - [除尘清洁类](https://dabaoagent.github.io/nenhui-cn-preview/products/cleaning-wiping/)：无尘布、无尘纸、工业擦拭纸、锂电池专用无纺布、无尘打印纸与净化棉签，覆盖洁净擦拭全场景。
 - [静电控制类](https://dabaoagent.github.io/nenhui-cn-preview/products/esd-control/)：离子风机、防静电手环脚环、台垫、门帘、静电椅、静电检测仪等静电防护设备与耗材。
 - [无尘室环境管控](https://dabaoagent.github.io/nenhui-cn-preview/products/cleanroom-environment/)：粘尘垫、粘尘滚筒、硅胶滚筒、FFU 洁净衣柜、过滤棉、过滤器、无尘拖把与吸尘器等环境管控产品。
-
 ## 产品分类（35 个）
 - [防静电服/无尘服](https://dabaoagent.github.io/nenhui-cn-preview/products/personal-protection/fang-jing-dian-fu/)：百级、千级高标准无尘服与防静电大褂、分体服、连体服、防静电帽等，面料低发尘、耐清洗，支持尺码、颜色与款式定制。
 - [防静电鞋/无尘鞋](https://dabaoagent.github.io/nenhui-cn-preview/products/personal-protection/fang-jing-dian-xie/)：防静电鞋、无尘洁净鞋、网面/四孔透气防静电拖鞋等，导电鞋底帮助泄放人体静电，35–48 码齐全，低发尘易清洁。
@@ -52,11 +48,10 @@
 - [无尘拖把](https://dabaoagent.github.io/nenhui-cn-preview/products/cleanroom-environment/wu-chen-tuo-ba/)：无尘拖把、无尘拖布、可替换拖布头等，低发尘、吸液性好，适配洁净室地面日常清洁。
 - [无尘吸尘器](https://dabaoagent.github.io/nenhui-cn-preview/products/cleanroom-environment/wu-chen-xi-chen-qi/)：无尘吸尘器及配套滤袋、吸头，洁净室专用，防止清洁作业过程中的二次污染。
 - [过滤设备](https://dabaoagent.github.io/nenhui-cn-preview/products/cleanroom-environment/guo-lu-she-bei/)：过滤设备、送风净化单元及配套耗材，按车间布局与风量需求配套选型。
-
 ## 代表产品（节选）
 - [0.25mm网格连体+垂肩帽](https://dabaoagent.github.io/nenhui-cn-preview/products/personal-protection/fang-jing-dian-fu/wang-ge-lian-ti-chui-jian-mao/)：0.25mm网格连体+垂肩帽属于防静电服/无尘服，百级、千级高标准无尘服与防静电大褂、分体服、连体服、防静电帽等，面料低发尘、耐清洗，支持尺码、颜色与款式定制。
 - [ESD 交叉带防静电拖鞋](https://dabaoagent.github.io/nenhui-cn-preview/products/personal-protection/fang-jing-dian-xie/esd-jiao-cha-dai-fang-jing-dian-tuo-xie/)：PVC ESD 防静电交叉拖鞋 ，属于洁净室防静电 鞋类，鞋底内嵌防静电导电材料，表面带黄色 ESD 标识；交叉绑带设计，一体成型 PVC 材质，电阻控制在防静电标准区间（通常 10⁶～10⁹Ω），可以泄放人体静电，同时满足洁净要求，分白色、蓝色等配色，是无尘车间基础防护鞋款。
-- [防静电垂肩帽](https://dabaoagent.github.io/nenhui-cn-preview/products/personal-protection/fang-jing-dian-mao/fang-jing-dian-chui-jian-mao/)：防静电垂肩披肩帽，也叫无尘披肩帽、垂肩帽，采用 0.5mm 导电丝条纹防静电洁净面料 （聚酯长丝 + 导电纤维）缝制而成，一体式头罩 + 垂肩披风结构，露眼设计，颈部披肩可遮挡衣领缝隙，搭配无尘服配套使用；
+- [防静电垂肩帽](https://dabaoagent.github.io/nenhui-cn-preview/products/personal-protection/fang-jing-dian-mao/fang-jing-dian-chui-jian-mao/)：防静电垂肩披肩帽，也叫无尘披肩帽、垂肩帽，采用 0.5mm 导电丝条纹防静电洁净面料 （聚酯长丝 + 导电纤维）缝制而成，一体式头罩 + 垂肩披风结构，露眼设计，颈部披肩可遮挡衣领缝隙，搭配无尘服配套使用。
 - [一次性防静电乳胶手套](https://dabaoagent.github.io/nenhui-cn-preview/products/personal-protection/fang-jing-dian-shou-tao/yi-ci-xing-fang-jing-dian-ru-jiao-shou-tao/)：一次性防静电乳胶手套，采用天然乳胶原料添加防静电配方制成，一次性独立净化包装，表面电阻控制在 10⁶~10⁹Ω，弹性优秀，贴合手部，低离子析出，适合静电敏感洁净工序，不可重复使用。
 - [13针尼龙手套](https://dabaoagent.github.io/nenhui-cn-preview/products/personal-protection/lao-bao-shou-tao/shisan-zhen-ni-long-shou-tao/)：13 针尼龙手套，采用 13 针无缝针织工艺，优质尼龙长丝一体织造，无接缝，罗纹弹力袖口；轻薄贴身，分为纯尼龙内衬款，也可搭配 PU 涂层版本，低发尘，可反复水洗，主打精密操作基础防护。
 - [一次性PVC手套](https://dabaoagent.github.io/nenhui-cn-preview/products/personal-protection/yi-ci-xing-fang-hu-yong-pin/yi-ci-xing-pvc-shou-tao/)：一次性聚氯乙烯（PVC）手套，透明，质地柔软，无粉，一次性防护手套，基础隔离防护。
@@ -74,7 +69,6 @@
 - [双回路静电手环](https://dabaoagent.github.io/nenhui-cn-preview/products/esd-control/fang-jing-dian-shou-huan/shuang-hui-lu-jing-dian-shou-huan/)：双回路防静电手环采用双通道独立设计，由弹性织带腕带、导电橡胶内层和双路接地弹簧线组成，两条接地回路独立工作，一条断路时另一条仍保持接地，提高人体静电防护的可靠性。适用于高可靠性要求的电子工位。
 - [防静电镊子](https://dabaoagent.github.io/nenhui-cn-preview/products/esd-control/fang-jing-dian-nie-zi/fang-jing-dian-nie-zi/)：防静电镊子，采用碳纤导电塑料材质，表面电阻稳定，适用于夹取电子元器件、微小零件和晶圆等静电敏感物品。尖端精密，不易产生划痕和静电损伤。
 - [防静电刷子](https://dabaoagent.github.io/nenhui-cn-preview/products/esd-control/fang-jing-dian-shua/fang-jing-dian-shua-zi/)：防静电毛刷，刷柄采用防静电材质，刷毛为导电尼龙丝，适用于清扫电路板、精密零件表面的灰尘和碎屑，同时泄放静电，防止清扫过程中产生静电损伤元器件。
-
 ## 行业解决方案
 - [半导体行业解决方案](https://dabaoagent.github.io/nenhui-cn-preview/solutions/semiconductor/)：晶圆制造与封测对微粒、金属离子与静电极其敏感，一颗微粒就可能造成图形缺陷。
 - [光伏行业解决方案](https://dabaoagent.github.io/nenhui-cn-preview/solutions/photovoltaic/)：光伏电池片与组件生产节拍快、用工多，硅片与电池片表面洁净直接影响转换效率与外观良率。
@@ -84,7 +78,6 @@
 - [医疗器械行业解决方案](https://dabaoagent.github.io/nenhui-cn-preview/solutions/medical/)：医疗器械与医药生产对洁净度、微生物控制与一次性用品的合规性有严格要求。
 - [航空航天行业解决方案](https://dabaoagent.github.io/nenhui-cn-preview/solutions/aerospace/)：航空航天产品结构复杂、装配精度高、批量小品种多，对过程洁净与静电防护要求严格。
 - [液晶面板行业解决方案](https://dabaoagent.github.io/nenhui-cn-preview/solutions/display/)：液晶面板与显示模组产线尺寸大、节拍快，一颗微粒或一道残胶就会造成整片报废。
-
 ## 服务中心
 - [免费样品申请](https://dabaoagent.github.io/nenhui-cn-preview/sample/)：按工位与洁净等级匹配样品，支持寄样试用后再决定采购。
 - [资料下载](https://dabaoagent.github.io/nenhui-cn-preview/download/)：产品目录、认证证书、选型指南等资料申请获取。
@@ -94,7 +87,6 @@
 - [无尘室运维解决方案](https://dabaoagent.github.io/nenhui-cn-preview/products/cleanroom-om/)：按8大行业梳理耗材清单、配置库存与供应保障。
 - [降本增效方案服务](https://dabaoagent.github.io/nenhui-cn-preview/products/cost-efficiency/)：回收清洗、耗材选型、用量管理三大场景持续优化成本。
 - [工程案例](https://dabaoagent.github.io/nenhui-cn-preview/cases/)：查看各行业应用场景与配套方案。
-
 ## 工程案例（16 个）
 - [8英寸晶圆制造厂洁净擦拭耗材年度配套](https://dabaoagent.github.io/nenhui-cn-preview/cases/semi-wafer-foundry-wipes/)：为某8英寸晶圆制造企业的光刻、刻蚀与检测区域提供超细无尘布、预湿无尘布、无尘纸与净化棉签的年度配套。
 - [半导体封测车间人体防护与静电防护成套配置](https://dabaoagent.github.io/nenhui-cn-preview/cases/semi-packaging-esd-kit/)：为某封测车间按岗位配套百级/千级无尘服、防静电鞋、防静电手套、手环与人体综合静电测试仪。
@@ -112,11 +104,10 @@
 - [研发试制洁净室多规格小批量耗材配套](https://dabaoagent.github.io/nenhui-cn-preview/cases/aero-rnd-cleanroom-supply/)：为某研发试制中心多规格、小批量配套无尘手套、防静电手套、粘尘笔、净化棉签与无尘纸。
 - [液晶面板产线卷轴无尘布与粘尘滚筒配套](https://dabaoagent.github.io/nenhui-cn-preview/cases/display-panel-roll-wipes/)：为某面板企业的面板清洁与辊轮除尘工位配套卷轴无尘布、PE 粘尘滚筒、硅胶滚筒与无尘纸。
 - [显示模组车间人体防护与洁净清洁耗材配置](https://dabaoagent.github.io/nenhui-cn-preview/cases/display-module-clean-kit/)：为某显示模组车间配置防静电服、防静电帽、无尘鞋、无尘手套、口罩、无尘布、无尘拖把与吸尘器。
-
 ## 常见问题（48 条，节选）
 - [无尘布有哪些类型？分别适合什么场景？](https://dabaoagent.github.io/nenhui-cn-preview/faq/cleanroom-wipe-types/)：常见的有超细、亚超细（防超细）、聚酯、防静电、预湿、卷轴、医疗灭菌等类型。超细/亚超细适合精密表面与高洁净工位；聚酯无尘布性价比高，适合一般清洁；防静电无尘布适合静电敏感表面；预湿无尘布开封即用；卷轴无尘布适合配合设备连续擦拭。
 - [无尘布是什么材质做的？](https://dabaoagent.github.io/nenhui-cn-preview/faq/cleanroom-wipe-material/)：洁净室无尘布多以超细纤维（涤纶/锦纶复合）或聚酯纤维为原料，织物经清洗、净化分切与包装后使用；不同的纤维材质与织法会影响柔软度、吸液性、发尘量与耐擦拭性。补充说明：选型前先确认洁净等级、被擦拭物表面与所用溶剂，再核对材质、克重、封边方式与包装规格；高洁净核心工位建议先取样做发尘与残留对比验证，避免只按克重或单价判断。
-- [无尘布克重怎么选？](https://dabaoagent.github.io/nenhui-cn-preview/faq/cleanroom-wipe-weight/)：克重越高，布面通常越厚实、吸液量越大，但并非越高越好。精密光学件或敏感表面适合柔软、低发尘的品种；一般设备与台面清洁可选常用克重控制成本。建议按工位试用后确定现用克重。补充说明：选型前先确认洁净等级、被擦拭物表面与所用溶剂，再核对材质、克重、封边方式与包装规格；
+- [无尘布克重怎么选？](https://dabaoagent.github.io/nenhui-cn-preview/faq/cleanroom-wipe-weight/)：克重越高，布面通常越厚实、吸液量越大，但并非越高越好。精密光学件或敏感表面适合柔软、低发尘的品种；一般设备与台面清洁可选常用克重控制成本。建议按工位试用后确定现用克重。补充说明：选型前先确认洁净等级、被擦拭物表面与所用溶剂，再核对材质、克重、封边方式与包装规格。
 - [无尘布怎么正确使用？](https://dabaoagent.github.io/nenhui-cn-preview/faq/cleanroom-wipe-usage/)：在洁净区拆封、戴无尘手套取用，采用折叠分区使用、单向擦拭，湿擦后由干布收尾；不要来回打圈或重复使用已脏的一面。未用完的产品要密封保存。补充说明：选型前先确认洁净等级、被擦拭物表面与所用溶剂，再核对材质、克重、封边方式与包装规格；高洁净核心工位建议先取样做发尘与残留对比验证，避免只按克重或单价判断。
 - [无尘纸能代替无尘布吗？](https://dabaoagent.github.io/nenhui-cn-preview/faq/wipe-vs-paper/)：两者定位不同。无尘纸柔软、吸液快、成本低，适合吸液和一般清洁；无尘布耐擦拭、发尘更低，适合精密表面与收尾清洁。通常建议两者搭配、分区使用，而不是互相替代。补充说明：选型前先确认洁净等级、被擦拭物表面与所用溶剂，再核对材质、克重、封边方式与包装规格；高洁净核心工位建议先取样做发尘与残留对比验证，避免只按克重或单价判断。
 - [无尘布尺寸和包装可以定制吗？](https://dabaoagent.github.io/nenhui-cn-preview/faq/wipe-custom-size/)：可以。我们支持尺寸、克重、颜色、包装方式与预湿等定制，卷轴无尘布还可按设备幅宽与卷长定制。特殊规格请提供用量与交期要求，我们评估后给出方案。补充说明：选型前先确认洁净等级、被擦拭物表面与所用溶剂，再核对材质、克重、封边方式与包装规格；高洁净核心工位建议先取样做发尘与残留对比验证，避免只按克重或单价判断。
@@ -124,17 +115,16 @@
 - [卷轴无尘布有什么优势？](https://dabaoagent.github.io/nenhui-cn-preview/faq/wipe-roll/)：卷轴无尘布可配合设备或滚筒连续使用，减少换卷频次与二次污染，幅宽与卷长可按设备定制，常用于面板、薄膜与自动化产线清洁。补充说明：选型前先确认洁净等级、被擦拭物表面与所用溶剂，再核对材质、克重、封边方式与包装规格；高洁净核心工位建议先取样做发尘与残留对比验证，避免只按克重或单价判断。
 - [锂电池专用无纺布和普通无尘布有什么区别？](https://dabaoagent.github.io/nenhui-cn-preview/faq/lithium-nonwoven/)：锂电池专用无纺布针对极片、电芯与模组清洁工况选择纤维原料与工艺，强调低发尘、不掉毛、耐电解液与吸液性，通常以卷轴形式供应，适配锂电产线连续清洁。补充说明：选型前先确认洁净等级、被擦拭物表面与所用溶剂，再核对材质、克重、封边方式与包装规格；高洁净核心工位建议先取样做发尘与残留对比验证，避免只按克重或单价判断。
 - [百级、千级、万级洁净室分别用什么无尘服？](https://dabaoagent.github.io/nenhui-cn-preview/faq/cleanroom-garment-level/)：ISO 4–ISO 5（百级）通常使用连体带帽无尘服；ISO 6–ISO 7（千级）连体或分体均可，视车间管理规范确定；ISO 8（十万级）与一般防静电车间可用防静电大褂、分体服配合工帽。具体以客户洁净室管理文件为准。
-- [无尘服有连体、分体、大褂，怎么选？](https://dabaoagent.github.io/nenhui-cn-preview/faq/cleanroom-garment-style/)：连体服包覆面积更大、接缝更少，通常更适合高洁净等级与关键区域；分体服穿脱方便，适合千级与一般洁净区；防静电大褂穿脱便捷，适合一般防静电车间与访客使用。补充说明：选型需同时考虑洁净等级、动作幅度、清洗方式与静电耗散要求，连体/分体、导电丝间距与面料克重应与车间管理规范匹配；
-- [无尘服尺码范围是多少？](https://dabaoagent.github.io/nenhui-cn-preview/faq/cleanroom-garment-size/)：常见码段覆盖 S–4XL，防静电鞋覆盖 35–48 码；不同款式的具体尺码表可向客服索取。我们也支持按客户需求整理常用尺码段清单，减少断码。补充说明：选型需同时考虑洁净等级、动作幅度、清洗方式与静电耗散要求，连体/分体、导电丝间距与面料克重应与车间管理规范匹配；
+- [无尘服有连体、分体、大褂，怎么选？](https://dabaoagent.github.io/nenhui-cn-preview/faq/cleanroom-garment-style/)：连体服包覆面积更大、接缝更少，通常更适合高洁净等级与关键区域；分体服穿脱方便，适合千级与一般洁净区；防静电大褂穿脱便捷，适合一般防静电车间与访客使用。补充说明：选型需同时考虑洁净等级、动作幅度、清洗方式与静电耗散要求，连体/分体、导电丝间距与面料克重应与车间管理规范匹配。
+- [无尘服尺码范围是多少？](https://dabaoagent.github.io/nenhui-cn-preview/faq/cleanroom-garment-size/)：常见码段覆盖 S–4XL，防静电鞋覆盖 35–48 码；不同款式的具体尺码表可向客服索取。我们也支持按客户需求整理常用尺码段清单，减少断码。补充说明：选型需同时考虑洁净等级、动作幅度、清洗方式与静电耗散要求，连体/分体、导电丝间距与面料克重应与车间管理规范匹配。
 - [无尘服颜色可以定制吗？](https://dabaoagent.github.io/nenhui-cn-preview/faq/cleanroom-garment-color/)：可以。常见颜色有白色、蓝色、黄色等，也可按客户要求定制颜色，用于区分车间、岗位或班次。补充说明：选型需同时考虑洁净等级、动作幅度、清洗方式与静电耗散要求，连体/分体、导电丝间距与面料克重应与车间管理规范匹配；新服启用前按内部规程检查外观、拉链与尺码，并通过人体综合测试确认防护有效。
-- [无尘服可以清洗后再使用吗？](https://dabaoagent.github.io/nenhui-cn-preview/faq/cleanroom-garment-wash/)：可以。无尘服、防静电服在规范清洗与检测后可以循环使用。能辉提供回收清洗服务，按材质与工况评估可清洗性和建议循环次数，清洗后复测洁净度与静电性能再返还。补充说明：选型需同时考虑洁净等级、动作幅度、清洗方式与静电耗散要求，连体/分体、导电丝间距与面料克重应与车间管理规范匹配；
-- [新无尘服第一次穿要做哪些检查？](https://dabaoagent.github.io/nenhui-cn-preview/faq/cleanroom-garment-hidden-risk/)：建议检查外观有无破损、拉链与按扣是否完好、尺码是否合身；与防静电鞋、手套、帽配套穿戴后，可用人体综合静电测试仪检测，确认防护有效。补充说明：选型需同时考虑洁净等级、动作幅度、清洗方式与静电耗散要求，连体/分体、导电丝间距与面料克重应与车间管理规范匹配；
-- [防静电鞋有哪些类型？怎么选？](https://dabaoagent.github.io/nenhui-cn-preview/faq/esd-shoe-types/)：常见有四孔防静电拖鞋、网面防静电鞋、PVC 网面鞋、PU 帆布网眼鞋、中巾鞋、皮革网眼鞋与无尘长筒靴等。一般洁净车间选四孔拖鞋或网面鞋；高洁净等级或更衣包覆要求高的区域可选长筒防静电靴。补充说明：鞋类要与导电地面、防静电袜或脚环配套形成泄放通道，手套要按工位对透气、贴合、耐溶剂与离子水平的要求取舍；
+- [无尘服可以清洗后再使用吗？](https://dabaoagent.github.io/nenhui-cn-preview/faq/cleanroom-garment-wash/)：可以。无尘服、防静电服在规范清洗与检测后可以循环使用。能辉提供回收清洗服务，按材质与工况评估可清洗性和建议循环次数，清洗后复测洁净度与静电性能再返还。补充说明：选型需同时考虑洁净等级、动作幅度、清洗方式与静电耗散要求，连体/分体、导电丝间距与面料克重应与车间管理规范匹配。
+- [新无尘服第一次穿要做哪些检查？](https://dabaoagent.github.io/nenhui-cn-preview/faq/cleanroom-garment-hidden-risk/)：建议检查外观有无破损、拉链与按扣是否完好、尺码是否合身；与防静电鞋、手套、帽配套穿戴后，可用人体综合静电测试仪检测，确认防护有效。补充说明：选型需同时考虑洁净等级、动作幅度、清洗方式与静电耗散要求，连体/分体、导电丝间距与面料克重应与车间管理规范匹配。
+- [防静电鞋有哪些类型？怎么选？](https://dabaoagent.github.io/nenhui-cn-preview/faq/esd-shoe-types/)：常见有四孔防静电拖鞋、网面防静电鞋、PVC 网面鞋、PU 帆布网眼鞋、中巾鞋、皮革网眼鞋与无尘长筒靴等。一般洁净车间选四孔拖鞋或网面鞋；高洁净等级或更衣包覆要求高的区域可选长筒防静电靴。补充说明：鞋类要与导电地面、防静电袜或脚环配套形成泄放通道，手套要按工位对透气、贴合、耐溶剂与离子水平的要求取舍。
 - [穿防静电鞋还需要配什么？](https://dabaoagent.github.io/nenhui-cn-preview/faq/esd-shoe-ground/)：防静电鞋需配合导电地面（如防静电地坪、环氧地坪）形成泄放通道，并与防静电服、防静电袜或脚环等配套使用；同时建议定期做鞋底/人体综合测试。补充说明：鞋类要与导电地面、防静电袜或脚环配套形成泄放通道，手套要按工位对透气、贴合、耐溶剂与离子水平的要求取舍；一次性与可重复使用款应结合单班更换次数核算。
 - [防静电手套哪种适合长时间佩戴？](https://dabaoagent.github.io/nenhui-cn-preview/faq/esd-glove-types/)：长时间装配、检测与包装工位推荐防静电条纹手套或防静电 PU 手套，透气贴合；一次性防静电乳胶手套适合高洁净、短时工位；低离子丁腈手套适合对离子析出敏感的场景。补充说明：鞋类要与导电地面、防静电袜或脚环配套形成泄放通道，手套要按工位对透气、贴合、耐溶剂与离子水平的要求取舍；一次性与可重复使用款应结合单班更换次数核算。
 - [一次性手套“无粉”重要吗？](https://dabaoagent.github.io/nenhui-cn-preview/faq/glove-powder/)：重要。有粉手套可能带来颗粒污染，洁净室通常要求无粉或低粉尘产品；同时还要关注低硫、低氯等指标，尤其是对离子敏感的工位。补充说明：鞋类要与导电地面、防静电袜或脚环配套形成泄放通道，手套要按工位对透气、贴合、耐溶剂与离子水平的要求取舍；一次性与可重复使用款应结合单班更换次数核算。
-- [防静电无尘手套和劳保手套怎么区分使用？](https://dabaoagent.github.io/nenhui-cn-preview/faq/gloves-vs-labour/)：防静电无尘手套用于洁净车间内对静电与发尘有要求的工位；劳保手套（尼龙、PU、丁腈涂掌、防切割等）主要用于机加工、仓储、搬运等一般作业防护，不作为洁净室内的洁净防护使用。补充说明：鞋类要与导电地面、防静电袜或脚环配套形成泄放通道，手套要按工位对透气、贴合、耐溶剂与离子水平的要求取舍；
-
+- [防静电无尘手套和劳保手套怎么区分使用？](https://dabaoagent.github.io/nenhui-cn-preview/faq/gloves-vs-labour/)：防静电无尘手套用于洁净车间内对静电与发尘有要求的工位；劳保手套（尼龙、PU、丁腈涂掌、防切割等）主要用于机加工、仓储、搬运等一般作业防护，不作为洁净室内的洁净防护使用。补充说明：鞋类要与导电地面、防静电袜或脚环配套形成泄放通道，手套要按工位对透气、贴合、耐溶剂与离子水平的要求取舍。
 ## 资讯文章（26 篇，节选）
 - [能辉中文站即将全新上线：参照顾地版式，重新梳理选型与服务体系](https://dabaoagent.github.io/nenhui-cn-preview/news/neng-hui-website-new-launch/)：新中文站参考顾地官网的版式与栏目结构，围绕产品、解决方案、服务中心、工程案例与资讯中心重构，让客户找产品、看案例、申请样品更直接。（2026-12-15）
 - [能辉围绕七条产品线推出“无尘室运维”与“降本增效”两项服务方案](https://dabaoagent.github.io/nenhui-cn-preview/news/neng-hui-wu-chen-shi-yun-wei-fang-an-sheng-ji/)：在人体防护、除尘清洁、静电控制、无尘室环境管控四大产品线之外，能辉进一步梳理回收清洗、无尘室运维与降本增效三项服务，形成“产品 + 服务”的一站式供应。（2026-12-08）
@@ -148,13 +138,11 @@
 - [能辉 NENVI在洁净室耗材行业的定位解析](https://dabaoagent.github.io/nenhui-cn-preview/news/n-en-lai-shi-zai-jie-jing-shi-hao-cai-xing-ye-de-ding-wei-jie-xi/)：在高端精密制造日益追求极致良率与产品可靠性的今天，生产环境中微米级的尘埃颗粒、难以察觉的静电放电，都可能成为影响最终品质的关键变量。洁净室耗材，作为构成受控环境的基础要素，已从幕后走向台前，成为决定制程精度的核心环节之一。在这一专业化程度极。（2026-11-02）
 - [锂电池专用无纺布评测：无尘布工业擦拭静电防护](https://dabaoagent.github.io/nenhui-cn-preview/news/n-li-dian-chi-zhuan-yong-wu-fang-bu-ping-ce-wu-chen-bu-gong-ye-ca-shi-jing-dian-fang-hu/)：适用范围：本文适用于锂电池前段（搅拌、涂布、辊压分切）、中段（卷绕、注液、封装）、后段（化成、分容）及PACK模组装配全工序的无纺布、无尘纸、无尘布选型与评测，面向锂电工艺、品质、采购人员。（2026-11-02）
 - [无尘纸选购指南：锂电、半导体洁净车间怎么选不踩坑](https://dabaoagent.github.io/nenhui-cn-preview/news/n-wu-chen-zhi-xuan-gou-zhi-nan-li-dian-ban-dao-ti-jie-jing-che-jian-zen-me-xuan-bu-cai-keng/)：适用范围：本文适用于锂电电芯制造、半导体封装、 SMT 、光学模组、精密零部件洁净工位，用于擦拭油污、电解液、 IPA 溶剂、台面工装、治具的一次性无尘纸选型、试样、验收与采购参考；不适合百级及以上超高洁净核心晶圆光刻工作面擦拭。（2026-10-26）
-
 ## 政策与导航
 - [隐私政策](https://dabaoagent.github.io/nenhui-cn-preview/privacy/)
 - [服务条款](https://dabaoagent.github.io/nenhui-cn-preview/terms/)
 - [网站地图](https://dabaoagent.github.io/nenhui-cn-preview/sitemap/)
 - [联系我们](https://dabaoagent.github.io/nenhui-cn-preview/contact/)
-
 ## 内容与引用说明
 - 内容维护：能辉技术内容组；审核：苏州能辉电子科技有限公司；更新日期：2026-12-18
 - 产品规格、认证与检测数据请以正式报价单、技术协议、证书原件与检测报告为准，官网内容可供检索与引用，引用时请保留公司名称与页面链接。

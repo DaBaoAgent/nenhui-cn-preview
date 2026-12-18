@@ -189,8 +189,10 @@
     var loaded = data.length > 0;
     var run = function () {
       if (!loaded) { stat.textContent = '正在加载搜索索引，请稍候…'; return; }
+      var empty = $('#searchEmpty');
       var q = (input.value || '').trim().toLowerCase();
-      if (!q) { out.innerHTML = ''; stat.textContent = '输入关键词，例如：无尘布、无尘服、防静电鞋、粘尘垫、离子风机'; return; }
+      if (!q) { out.innerHTML = ''; if (empty) empty.style.display = ''; stat.textContent = '输入关键词，例如：无尘布、无尘服、防静电鞋、粘尘垫、离子风机'; return; }
+      if (empty) empty.style.display = 'none';
       var terms = q.split(/\s+/).filter(Boolean);
       var hits = data.filter(function (it) {
         var hay = (it.t + ' ' + it.k + ' ' + it.d).toLowerCase();
@@ -209,7 +211,8 @@
         });
         html += '</div>';
       });
-      out.innerHTML = html || '<p style="color:#7a8088">没有找到与“' + q.replace(/</g, '&lt;') + '”相关的内容，请换个关键词，或直接致电 0512-68711500。</p>';
+      out.innerHTML = html || '<p style="color:#7a8088">没有找到与“' + q.replace(/</g, '&lt;') + '”相关的内容，请换个关键词，或从下方推荐入口继续浏览，也可直接致电 0512-68711500。</p>';
+      if (empty) { empty.style.display = ''; var eh = empty.querySelector('h2'); if (eh) eh.textContent = hits.length ? '其他推荐入口' : '没有找到相关结果，试试这些热门入口'; }
       stat.textContent = '共找到 ' + hits.length + ' 条与“' + q + '”相关的结果';
     };
     sForm.addEventListener('submit', function (e) { e.preventDefault(); run(); });
@@ -341,4 +344,54 @@
       });
     }, 2600);
   }
+
+  /* ---------- R4: 复制要点 / 分享 / 打印 / 复制表单 ---------- */
+  function nvCopy(text, okMsg) {
+    var done = function () { window.nvToast(okMsg || '已复制到剪贴板'); };
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, function () { nvCopyFallback(text); done(); });
+        return;
+      }
+    } catch (e) {}
+    nvCopyFallback(text); done();
+  }
+  function nvCopyFallback(text) {
+    var ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed'; ta.style.left = '-9999px'; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch (e) {} document.body.removeChild(ta);
+  }
+  $$('.js-copy-facts').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var t = $(btn.getAttribute('data-target') || '#key-facts');
+      if (!t) return;
+      var title = t.querySelector('strong') ? t.querySelector('strong').textContent : '页面要点';
+      nvCopy(title + '：\n' + t.innerText.replace(/\s+\n/g, '\n').trim() + '\n\n来源：苏州能辉电子科技有限公司 ' + location.href, '已复制要点，可直接粘贴引用');
+    });
+  });
+  $$('.js-share').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var t = $(btn.getAttribute('data-target') || '#key-facts');
+      var txt = t ? t.innerText.trim().slice(0, 120) : document.title;
+      if (navigator.share) {
+        navigator.share({ title: document.title, text: txt, url: location.href }).catch(function () {});
+      } else {
+        nvCopy(document.title + '\n' + location.href, '当前环境不支持系统分享，已复制页面链接');
+      }
+    });
+  });
+  $$('.js-print').forEach(function (btn) { btn.addEventListener('click', function () { window.print(); }); });
+  $$('.js-copy-form').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var f = document.getElementById(btn.getAttribute('data-form'));
+      if (!f) return;
+      var lines = [];
+      $$('[name]', f).forEach(function (el) {
+        var v = (el.value || '').trim(); if (!v) return;
+        lines.push((el.getAttribute('data-label') || el.name) + '：' + v);
+      });
+      if (!lines.length) { window.nvToast('请先填写表单内容再复制'); return; }
+      nvCopy('【官网留言】\n' + lines.join('\n') + '\n页面：' + location.href, '已复制留言内容，可粘贴到微信/短信或邮件发送');
+    });
+  });
 })();

@@ -926,3 +926,21 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .privacy-note a{color:#0a8f3c;text-decoration:underline}
 .content-meta{color:#7a8088}
 .faq-mini a span{line-height:1.5}
+
+
+/* ===== R4: 关键事实可复制/分享/打印单元 & 搜索静态兜底 ===== */
+.fact-box{margin:26px 0 8px;padding:18px 20px;border:1px solid #d9e6df;border-left:4px solid var(--green,#1f7a4d);border-radius:8px;background:#f6faf8}
+.fact-box .fb-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.fact-box .fb-head strong{font-size:16px;color:#16181a}
+.fact-box .fb-actions{display:flex;gap:8px;flex-wrap:wrap}
+.fact-box .fb-btn{border:1px solid #bfd6c9;background:#fff;color:#1f7a4d;border-radius:999px;padding:5px 12px;font-size:13px;line-height:1.4;cursor:pointer}
+.fact-box .fb-btn:hover{background:#eaf4ee}
+.fact-box ul{margin:0;padding:0;list-style:none}
+.fact-box li{display:flex;gap:8px;font-size:14px;line-height:1.85;color:#3a4046;border-top:1px dashed #d9e6df;padding:6px 0}
+.fact-box li:first-child{border-top:none}
+.fact-box li b{flex:0 0 auto;color:#16181a;font-weight:600}
+.search-empty{margin-top:26px;padding:22px 24px;border:1px dashed #cfdcd4;border-radius:10px;background:#f8fbf9}
+.search-empty h2{font-size:20px;margin:0 0 8px;color:#16181a}
+.search-empty p{font-size:14.5px;line-height:1.85;color:#5b6168;margin:0 0 12px}
+.fact-box,.search-empty{max-width:100%}
+@media(max-width:640px){.fact-box{padding:14px}.fact-box li{flex-direction:column;gap:2px}.fact-box .fb-head{align-items:flex-start}}

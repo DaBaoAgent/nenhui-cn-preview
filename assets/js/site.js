@@ -107,14 +107,14 @@
         var list = items.filter(function (el) { return c === 'all' || el.getAttribute('data-news-cat') === c; });
         // 重排：第一项进大图，其余进侧栏
         if (list.length && feat) {
-          var a = list[0], img = a.getAttribute('data-img'), cat = a.getAttribute('data-cat-name'), title = a.getAttribute('data-title'), sum = a.getAttribute('data-summary'), href = a.getAttribute('href'), date = a.getAttribute('data-date');
+          var a = list[0], img = a.getAttribute('data-img'), cat = a.getAttribute('data-cat-name'), title = a.getAttribute('data-title'), sum = a.getAttribute('data-summary'), href = a.getAttribute('data-href') || a.getAttribute('href'), date = a.getAttribute('data-date');
           feat.setAttribute('href', href);
           $('.txt', feat).innerHTML = '<span class="cat">' + cat + '</span><h3>' + title + '</h3><p>' + sum + '</p>';
           $('img', feat).src = img; $('img', feat).alt = title;
           var side = $('#newsSide'); if (side) {
             side.innerHTML = '';
             list.slice(1, 4).forEach(function (el) {
-              var d = document.createElement('a'); d.href = el.getAttribute('href'); d.className = 'news-item';
+              var d = document.createElement('a'); d.href = el.getAttribute('data-href') || el.getAttribute('href'); d.className = 'news-item';
               d.innerHTML = '<div class="pic"><img src="' + el.getAttribute('data-thumb') + '" alt="' + el.getAttribute('data-title') + '" loading="lazy"></div><div class="txt"><span class="cat">' + el.getAttribute('data-cat-name') + '</span><h4>' + el.getAttribute('data-title') + '</h4><time>' + el.getAttribute('data-date') + '</time></div>';
               side.appendChild(d);
             });
@@ -186,7 +186,9 @@
   if (sForm) {
     var input = $('#searchInput'), out = $('#searchResults'), stat = $('#searchStat');
     var data = window.SEARCH_DATA || [];
+    var loaded = data.length > 0;
     var run = function () {
+      if (!loaded) { stat.textContent = '正在加载搜索索引，请稍候…'; return; }
       var q = (input.value || '').trim().toLowerCase();
       if (!q) { out.innerHTML = ''; stat.textContent = '输入关键词，例如：无尘布、无尘服、防静电鞋、粘尘垫、离子风机'; return; }
       var terms = q.split(/\s+/).filter(Boolean);
@@ -196,7 +198,7 @@
       });
       var groups = {};
       hits.slice(0, 120).forEach(function (h) { (groups[h.g] = groups[h.g] || []).push(h); });
-      var order = ['产品', '产品分类', '行业解决方案', '常见问题', '资讯文章', '工程案例', '关键词专题', '页面'];
+      var order = ['产品', '产品分类', '产品线', '行业解决方案', '服务', '常见问题', '资讯文章', '新闻分类', '工程案例', '关键词专题', '关于能辉', '页面'];
       var html = '';
       order.forEach(function (g) {
         if (!groups[g]) return;
@@ -212,7 +214,16 @@
     };
     sForm.addEventListener('submit', function (e) { e.preventDefault(); run(); });
     var m = location.search.match(/[?&]q=([^&]+)/);
-    if (m) { input.value = decodeURIComponent(m[1].replace(/\+/g, ' ')); run(); }
+    if (m) { input.value = decodeURIComponent(m[1].replace(/\+/g, ' ')); }
+    var idxUrl = sForm.getAttribute('data-search-index');
+    if (!loaded && idxUrl) {
+      fetch(idxUrl).then(function (r) { if (!r.ok) throw new Error('http'); return r.json(); }).then(function (d) {
+        data = Array.isArray(d) ? d : []; loaded = true;
+        if ((input.value || '').trim().length >= 1) run();
+      }).catch(function () {
+        stat.textContent = '搜索索引加载失败，请刷新页面重试，或直接致电 0512-68711500。';
+      });
+    } else if (m) { run(); }
     input.addEventListener('input', function () { if (input.value.length >= 2) run(); });
   }
 

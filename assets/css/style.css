@@ -925,6 +925,15 @@ html{scroll-padding-top:96px}
 .page-banner .pb-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
 .page-banner::before,.page-banner::after{z-index:1}
 .page-banner .pb-in{z-index:2}
+/* R7: 含文字海报/场景图横幅改为左右分栏（图整幅置右，不与标题叠压；手机端隐藏图） */
+.page-banner.pb-split{background:linear-gradient(105deg,#0B4F9C 0%,#0E5FB4 62%,#1470C8 100%)}
+.page-banner.pb-split::before{background:none}
+.page-banner.pb-split .pb-bg{left:auto;right:0;width:min(46%,604px);height:100%;object-fit:contain;object-position:right center;border-radius:14px 0 0 14px;box-shadow:-18px 0 40px rgba(4,36,80,.28)}
+.page-banner.pb-split .pb-in{padding-right:calc(min(46vw,604px) + 48px)}
+@media (max-width:760px){
+  .page-banner.pb-split .pb-bg{display:none}
+  .page-banner.pb-split .pb-in{padding-right:16px}
+}
 .skip-nav{position:absolute;left:-9999px;top:0;background:#fff;color:#0B4F9C;padding:10px 16px;z-index:9999;border-radius:0 0 6px 0;font-weight:700}
 .skip-nav:focus{left:0}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #1976D2;outline-offset:2px}
